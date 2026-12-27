@@ -7,7 +7,7 @@ cask "cap-ten" do
   desc "Unofficial app for running REVIAN RED cap sessions"
   homepage "https://github.com/ericclemmons/cap-ten"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Cap Ten.app"
 
