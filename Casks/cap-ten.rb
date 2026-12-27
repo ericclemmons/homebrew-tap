@@ -1,6 +1,6 @@
 cask "cap-ten" do
-  version "1.0.0"
-  sha256 "c52902eb4b98405da8151723f5142beb612032dd59bff685a061789010fa4551"
+  version "1.0.1"
+  sha256 "22aa07b1155f8492415c971b355ba32cb92cd9a63e36e8b001ef60b20d24d69f"
 
   url "https://github.com/ericclemmons/cap-ten/releases/download/v#{version}/Cap-Ten-Mac.zip"
   name "Cap Ten"
