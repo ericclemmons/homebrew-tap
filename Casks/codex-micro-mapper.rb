@@ -1,6 +1,6 @@
 cask "codex-micro-mapper" do
-  version "0.1.12"
-  sha256 "8c57c488cf99b17ee301a9e3b4b19ac63622eb9db25f9c6e071e86bac35c081e"
+  version "0.1.13"
+  sha256 "a39275f8933637d96e39c8f68127d878bd0fec21f44d39bf76e077baaa65d4b6"
 
   url "https://github.com/ericclemmons/codex-micro-mapper/releases/download/v#{version}/Codex-Micro-Mapper.zip"
   name "Codex Micro Mapper"
