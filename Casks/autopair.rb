@@ -1,6 +1,6 @@
 cask "autopair" do
-  version "2.0.7"
-  sha256 "c1f4231ae0c139732b210828508597bf22e66ef166fc0707208d4e533e1b67bf"
+  version "2.0.8"
+  sha256 "05f42d2e318227c7829e8e30da76a6394624b7b629197a410ce97a3d72225ca9"
 
   url "https://github.com/ericclemmons/autopair/releases/download/v#{version}/AutoPair.zip"
   name "AutoPair"
@@ -11,6 +11,7 @@ cask "autopair" do
   depends_on macos: :sequoia
 
   app "AutoPair.app"
+  binary "#{appdir}/AutoPair.app/Contents/MacOS/AutoPair", target: "autopair"
 
   postflight_steps do
     run "/usr/bin/xattr",
