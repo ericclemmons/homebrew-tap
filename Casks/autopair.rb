@@ -1,6 +1,6 @@
 cask "autopair" do
-  version "2.0.12"
-  sha256 "21a0ceb9bf1269ece1e4b6005812786452b21900310f8acec5b5ff7586988892"
+  version "2.0.13"
+  sha256 "b22c9d07fd2ab07bb6553caed8ce9ebdd30802143a2fc85ad684759504607913"
 
   url "https://github.com/ericclemmons/autopair/releases/download/v#{version}/AutoPair.zip"
   name "AutoPair"
